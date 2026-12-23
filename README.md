@@ -310,4 +310,4 @@ I turn ideas into working prototypes, from UI design in **Figma** to full-stack 
 
 </div>
 
-<!-- profile-automation: 2026-12-23T06:25:30.953Z -->
+<!-- profile-automation: 2026-12-23T06:28:05.261Z -->
